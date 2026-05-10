@@ -14,5 +14,7 @@ function countNegatives(arr)
 let arr = [2, -1, 3, -4, 5, -6];
 
 countNegatives(arr); // Output: 3
+
 let res = countNegatives(arr);
+
 console.log(res); // Output: 3
