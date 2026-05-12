@@ -11,6 +11,7 @@ function secondLargest(arr) {
         }
     }
     return secondLargest;
+    
 }
 
 let arr = [2, -1, 3, -4, 5, -6];
